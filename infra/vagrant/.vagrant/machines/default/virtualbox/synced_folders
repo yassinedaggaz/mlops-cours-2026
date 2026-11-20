@@ -1,0 +1,1 @@
+{"virtualbox":{"/opt/mlops-infra":{"mount_options":["ro","uid=1000","gid=1000","_netdev"],"guestpath":"/opt/mlops-infra","hostpath":"C:/mlOps/mlops-cours-2026/infra","disabled":false,"__vagrantfile":true},"/vagrant":{"guestpath":"/vagrant","hostpath":"C:/mlOps/mlops-cours-2026/infra/vagrant","disabled":false,"__vagrantfile":true}}}
